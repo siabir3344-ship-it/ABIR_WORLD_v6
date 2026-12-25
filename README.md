@@ -10,9 +10,9 @@ rm -rf ABIR_WORLD_v0.2
 rm -rf ABIR_WORLD_v0.3
 rm -rf ABIR_WORLD_v0.4
 rm -rf ABIR_WORLD_v6
-git clone https://github.com/siabir3344-ship-it/ABIR_WORLD_v0.4.git
-cd ABIR_WORLD_v0.4
-python ABIR_WORLD_v0.4.py
+git clone https://github.com/siabir3344-ship-it/ABIR_WORLD_v6.git
+cd ABIR_WORLD_v6
+python ABIR_WORLD_v6.py
 ```
 
 ---
